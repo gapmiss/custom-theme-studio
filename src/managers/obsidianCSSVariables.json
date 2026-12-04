@@ -112,10 +112,10 @@
         "--button-transition": "none"
     },
     "callout": {
-        "--callout-border-width": "0px",
-        "--callout-border-opacity": ".25",
-        "--callout-padding": "var(--size-4-3) var(--size-4-3) var(--size-4-3) var(--size-4-6)",
-        "--callout-radius": "var(--radius-s)",
+        "--callout-border-width": "var(--border-width)",
+        "--callout-border-opacity": ".05",
+        "--callout-padding": "var(--size-4-4)",
+        "--callout-radius": "var(--radius-m)",
         "--callout-blend-mode": "var(--highlight-mix-blend-mode)",
         "--callout-title-color": "inherit",
         "--callout-title-padding": "0",
@@ -246,6 +246,13 @@
         "--cursor": "default",
         "--cursor-link": "pointer"
     },
+    "datepicker": {
+        "--date-picker-day-background-hover": "var(--background-modifier-hover)",
+        "--date-picker-day-color-hover": "var(--text-normal)",
+        "--date-picker-day-selected-background": "var(--interactive-accent)",
+        "--date-picker-day-selected-color": "var(--text-on-accent)",
+        "--date-picker-day-selected-font-weight": "var(--nav-item-weight-active)"
+    },
     "dialog": {
         "--dialog-width": "560px",
         "--dialog-max-width": "80vw",
@@ -300,6 +307,7 @@
         "--embed-block-shadow-hover": "0 0 0 1px var(--background-modifier-border), inset 0 0 0 1px var(--background-modifier-border)"
     },
     "file": {
+        "--backlinks-gap": "3em",
         "--file-line-width": "700px",
         "--file-folding-offset": "24px",
         "--file-margins": "var(--file-margins-y) var(--file-margins-x)",
@@ -331,7 +339,23 @@
         "--footnote-padding-block": "var(--size-2-3)",
         "--footnote-padding-inline": "var(--size-2-3)",
         "--footnote-radius": "var(--radius-s)",
-        "--footnote-size": "var(--font-smaller)"
+        "--footnote-size": "var(--font-smaller)",
+        "--footnote-color": "inherit",
+        "--footnote-ref-size": ".8em",
+        "--footnote-ref-heading-size": "calc(var(--font-preferred-size) * .8)",
+        "--footnote-ref-color": "var(--text-muted)",
+        "--footnote-ref-color-hover": "var(--text-accent)",
+        "--footnote-ref-decoration": "none",
+        "--footnote-ref-decoration-hover": "none",
+        "--footnote-ref-background": "var(--background-primary-alt)",
+        "--footnote-ref-background-hover": "hsla(var(--interactive-accent-hsl), .1)",
+        "--footnote-ref-border-width": "0px",
+        "--footnote-ref-border-color": "var(--background-modifier-border)",
+        "--footnote-ref-padding-x": ".4em",
+        "--footnote-ref-padding-y": ".05em",
+        "--footnote-ref-radius": "2em",
+        "--footnote-ref-corner-shape": "round",
+        "--footnote-ref-weight": "var(--font-normal)"
     },
     "graph": {
         "--graph-controls-width": "240px",
@@ -439,7 +463,8 @@
         "--icon-opacity": ".85",
         "--icon-opacity-hover": "1",
         "--icon-opacity-active": "1",
-        "--clickable-icon-radius": "var(--radius-s)"
+        "--clickable-icon-radius": "var(--radius-s)",
+        "--clickable-icon-corner-shape": "var(--corner-shape)"
     },
     "indentation": {
         "--indent-size": "4",
@@ -577,6 +602,7 @@
         "--pill-padding-x": ".65em",
         "--pill-padding-y": ".25em",
         "--pill-radius": "2em",
+        "--pill-corner-shape": "round",
         "--pill-weight": "inherit"
     },
     "navigation": {
@@ -961,8 +987,10 @@
         "--toggle-border-width": "2px",
         "--toggle-width": "40px",
         "--toggle-radius": "18px",
+        "--toggle-corner-shape": "round",
         "--toggle-thumb-color": "white",
         "--toggle-thumb-radius": "18px",
+        "--toggle-thumb-corner-shape": "round",
         "--toggle-thumb-height": "18px",
         "--toggle-thumb-width": "18px",
         "--toggle-thumb-opacity-active": "1",

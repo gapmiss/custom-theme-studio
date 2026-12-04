@@ -56,6 +56,7 @@ const variableCategories: Record<string, { text?: string; parent?: string; categ
 	cts: { parent: 'CTS', category: 'Custom Theme Studio plugin', text: 'Variables for the element selector and highlighted element' },
 	cursor: { parent: 'Foundations', category: 'Cursor' },
 	custom: { parent: 'CTS', category: 'Custom variables', text: 'Custom variables' },
+	datepicker: { parent: 'Components', category: 'Date+picker', text: 'Date picker variables' },
 	deprecated: { parent: 'Foundations', category: 'Deprecated', text: 'Older variables that still work so existing themes don\'t break.' },
 	dialog: { parent: 'Components', category: 'Dialog' },
 	divider: { parent: 'Window', category: 'Divider' },

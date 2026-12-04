@@ -190,7 +190,7 @@ The CSS file contains your variables, then your enabled rules, with your name an
 
 Turn off **Enable theme** in the studio when you test this, or your changes will be applied twice.
 
-Bump **Version** each time you release an update. The default minimum Obsidian version is `0.15.0`. If your theme uses variables added in newer releases (anything using `color-mix()`, for example), set it to the version that introduced them, like `1.13.0`. The Mermaid diagram variables (`--mermaid-*`) need `1.15.0`.
+Bump **Version** each time you release an update. The default minimum Obsidian version is `0.15.0`. If your theme uses variables added in newer releases (anything using `color-mix()`, for example), set it to the version that introduced them, like `1.13.0`. The Mermaid diagram variables (`--mermaid-*`) need `1.15.0`. The date picker variables (`--date-picker-*`), footnote reference variables (`--footnote-ref-*`) and `--backlinks-gap` need `1.16.0`.
 
 ## Commands
 
